@@ -1,0 +1,44 @@
+[
+  {
+    "vendor_id": "vendor-apex-circuits",
+    "supplier_name": "Apex Circuits GmbH",
+    "category": "industrial sensors",
+    "country": "Germany",
+    "criticality": "high",
+    "requested_go_live_days": 10,
+    "handles_customer_data": true,
+    "sanctions_screen": "clear",
+    "security_assessment": "conditional_pass",
+    "insurance_coverage": "adequate",
+    "msa_signed": true,
+    "requested_by": "plant-modernization-program"
+  },
+  {
+    "vendor_id": "vendor-orbit-logistics",
+    "supplier_name": "Orbit Logistics LLC",
+    "category": "regional freight",
+    "country": "United Arab Emirates",
+    "criticality": "medium",
+    "requested_go_live_days": 7,
+    "handles_customer_data": false,
+    "sanctions_screen": "pending",
+    "security_assessment": "pass",
+    "insurance_coverage": "adequate",
+    "msa_signed": true,
+    "requested_by": "aftermarket-operations"
+  },
+  {
+    "vendor_id": "vendor-blue-harbor",
+    "supplier_name": "Blue Harbor Staffing",
+    "category": "temporary labor",
+    "country": "United Kingdom",
+    "criticality": "medium",
+    "requested_go_live_days": 21,
+    "handles_customer_data": false,
+    "sanctions_screen": "clear",
+    "security_assessment": "pass",
+    "insurance_coverage": "limited",
+    "msa_signed": false,
+    "requested_by": "warehouse-operations"
+  }
+]

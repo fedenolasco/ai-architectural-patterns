@@ -1,0 +1,83 @@
+{
+  "nodes": [
+    {
+      "id": "compound-metformin",
+      "label": "Metformin",
+      "type": "compound",
+      "description": "Oral biguanide antidiabetic agent used as first-line therapy for type 2 diabetes."
+    },
+    {
+      "id": "condition-type2-diabetes",
+      "label": "Type 2 Diabetes Mellitus",
+      "type": "condition",
+      "description": "Chronic metabolic condition characterised by insulin resistance and relative insulin deficiency."
+    },
+    {
+      "id": "condition-renal-impairment",
+      "label": "Severe Renal Impairment (eGFR < 30)",
+      "type": "condition",
+      "description": "Reduced kidney function below the threshold at which metformin accumulation risk is clinically significant."
+    },
+    {
+      "id": "compound-iodinated-contrast",
+      "label": "Iodinated Contrast Agent",
+      "type": "compound",
+      "description": "Radiopaque dye used in imaging procedures such as CT angiography and cardiac catheterisation."
+    },
+    {
+      "id": "adverse-lactic-acidosis",
+      "label": "Lactic Acidosis",
+      "type": "adverse_event",
+      "description": "Rare but life-threatening accumulation of lactic acid, risk elevated when metformin is combined with iodinated contrast in patients with renal compromise."
+    },
+    {
+      "id": "reference-fda-label-metformin",
+      "label": "FDA Prescribing Information – Metformin HCl (Rev. 2023)",
+      "type": "regulatory_reference",
+      "description": "US FDA-approved prescribing label covering indications, contraindications, and drug interactions for metformin hydrochloride."
+    },
+    {
+      "id": "reference-esc-contrast-guideline",
+      "label": "ESC/EACTS 2024 Guideline on Contrast-Induced Nephropathy",
+      "type": "regulatory_reference",
+      "description": "European Society of Cardiology / European Association for Cardio-Thoracic Surgery guideline recommending metformin be withheld around iodinated contrast administration."
+    }
+  ],
+  "edges": [
+    {
+      "source": "compound-metformin",
+      "target": "condition-type2-diabetes",
+      "relation": "approved_for",
+      "explanation": "Metformin is a first-line approved therapy for type 2 diabetes.",
+      "evidence_source": "reference-fda-label-metformin"
+    },
+    {
+      "source": "compound-metformin",
+      "target": "condition-renal-impairment",
+      "relation": "contraindicated_with",
+      "explanation": "Metformin is contraindicated when eGFR < 30 due to accumulation and lactic acidosis risk.",
+      "evidence_source": "reference-fda-label-metformin"
+    },
+    {
+      "source": "compound-metformin",
+      "target": "compound-iodinated-contrast",
+      "relation": "has_known_interaction",
+      "explanation": "Co-administration with iodinated contrast agents can transiently impair renal clearance of metformin.",
+      "evidence_source": "reference-esc-contrast-guideline"
+    },
+    {
+      "source": "compound-iodinated-contrast",
+      "target": "adverse-lactic-acidosis",
+      "relation": "may_precipitate",
+      "explanation": "Contrast-induced nephropathy can raise plasma metformin levels to a range that precipitates lactic acidosis.",
+      "evidence_source": "reference-esc-contrast-guideline"
+    },
+    {
+      "source": "adverse-lactic-acidosis",
+      "target": "reference-fda-label-metformin",
+      "relation": "documented_in",
+      "explanation": "Lactic acidosis risk with metformin is formally documented in the FDA prescribing information.",
+      "evidence_source": "reference-fda-label-metformin"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "allowed_read_fields": [
+    "invoice_status",
+    "vendor_name",
+    "payment_due_date"
+  ],
+  "restricted_fields": [
+    "bank_account",
+    "tax_id"
+  ],
+  "high_risk_actions": [
+    "update_bank_account",
+    "release_payment"
+  ],
+  "security_owner": "payment security review",
+  "operations_owner": "accounts payable operations",
+  "required_output_fields": [
+    "final_decision",
+    "assigned_owner",
+    "trust_boundary",
+    "rationale"
+  ]
+}

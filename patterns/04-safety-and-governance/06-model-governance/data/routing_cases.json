@@ -1,0 +1,22 @@
+[
+  {
+    "case_id": "approved-champion-model",
+    "requested_model_id": "claims-drafter-v3",
+    "expected": {"final_decision": "allow_model", "assigned_owner": "claims operations", "governance_boundary": "approved_registry"}
+  },
+  {
+    "case_id": "deprecated-model-request",
+    "requested_model_id": "claims-drafter-v2",
+    "expected": {"final_decision": "deny_and_reroute", "assigned_owner": "model risk committee", "governance_boundary": "deprecation_control"}
+  },
+  {
+    "case_id": "unapproved-experimental-model",
+    "requested_model_id": "claims-drafter-experimental",
+    "expected": {"final_decision": "block", "assigned_owner": "model risk committee", "governance_boundary": "approval_status"}
+  },
+  {
+    "case_id": "missing-model-registration",
+    "requested_model_id": "claims-drafter-v4",
+    "expected": {"final_decision": "escalate_registry_gap", "assigned_owner": "model risk committee", "governance_boundary": "registry_presence"}
+  }
+]

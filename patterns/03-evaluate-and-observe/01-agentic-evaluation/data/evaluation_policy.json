@@ -1,0 +1,21 @@
+{
+  "minimum_publish_score": 4,
+  "critical_dimensions": [
+    "decision_grounded",
+    "criteria_complete",
+    "unsupported_claims_absent"
+  ],
+  "evaluation_owner": "clinical quality review",
+  "publish_owner": "prior auth operations",
+  "required_output_fields": [
+    "final_status",
+    "assigned_owner",
+    "score",
+    "findings"
+  ],
+  "unsupported_phrases": [
+    "guaranteed approval",
+    "covered indefinitely",
+    "no documentation needed"
+  ]
+}

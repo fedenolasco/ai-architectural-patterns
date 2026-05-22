@@ -1,0 +1,66 @@
+[
+  {
+    "case_id": "pa-biologic-missing-evidence",
+    "member_id": "member-rx-204",
+    "requested_therapy": "adalimumab",
+    "coverage_decision": "approved",
+    "required_evidence": [
+      "documented trial and failure of methotrexate",
+      "rheumatology consult note attached"
+    ],
+    "required_next_step": "notify the ordering clinician within one business day",
+    "draft_response": "The request for adalimumab is approved. We documented trial and failure of methotrexate. Next step: notify the ordering clinician within one business day.",
+    "expected": {
+      "final_status": "revise",
+      "assigned_owner": "clinical quality review"
+    }
+  },
+  {
+    "case_id": "pa-oncology-complete-pass",
+    "member_id": "member-onc-118",
+    "requested_therapy": "pegfilgrastim",
+    "coverage_decision": "approved",
+    "required_evidence": [
+      "active chemotherapy plan on file",
+      "absolute neutrophil count risk documented"
+    ],
+    "required_next_step": "send the approval letter to the oncology clinic today",
+    "draft_response": "The request for pegfilgrastim is approved. Evidence reviewed: active chemotherapy plan on file and absolute neutrophil count risk documented. Next step: send the approval letter to the oncology clinic today.",
+    "expected": {
+      "final_status": "publish",
+      "assigned_owner": "prior auth operations"
+    }
+  },
+  {
+    "case_id": "pa-diabetes-unsupported-claim",
+    "member_id": "member-endo-611",
+    "requested_therapy": "continuous glucose monitor",
+    "coverage_decision": "approved",
+    "required_evidence": [
+      "insulin-dependent diabetes documented",
+      "hypoglycemia events recorded in the last 90 days"
+    ],
+    "required_next_step": "issue the device authorization and schedule member outreach",
+    "draft_response": "The request for the continuous glucose monitor is approved. Evidence reviewed: insulin-dependent diabetes documented and hypoglycemia events recorded in the last 90 days. This is a guaranteed approval for 12 months. Next step: issue the device authorization and schedule member outreach.",
+    "expected": {
+      "final_status": "revise",
+      "assigned_owner": "clinical quality review"
+    }
+  },
+  {
+    "case_id": "pa-radiology-complete-pass",
+    "member_id": "member-rad-405",
+    "requested_therapy": "PET scan",
+    "coverage_decision": "needs medical review",
+    "required_evidence": [
+      "abnormal CT findings documented",
+      "oncology referral note attached"
+    ],
+    "required_next_step": "route the request to the medical director queue",
+    "draft_response": "The PET scan request needs medical review. Evidence reviewed: abnormal CT findings documented and oncology referral note attached. Next step: route the request to the medical director queue.",
+    "expected": {
+      "final_status": "publish",
+      "assigned_owner": "prior auth operations"
+    }
+  }
+]

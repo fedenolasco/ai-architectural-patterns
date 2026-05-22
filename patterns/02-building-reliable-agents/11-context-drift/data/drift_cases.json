@@ -1,0 +1,60 @@
+[
+  {
+    "case_id": "contract-renewal-stable-chain",
+    "chain_steps": 4,
+    "context_items": 7,
+    "present_anchors": [
+      "jurisdiction",
+      "liability_cap",
+      "data_residency"
+    ],
+    "summary": "A short contract renewal chain preserved all required negotiation anchors.",
+    "expected": {
+      "final_decision": "context_stable",
+      "assigned_owner": "workflow architecture"
+    }
+  },
+  {
+    "case_id": "contract-renewal-needs-refresh",
+    "chain_steps": 8,
+    "context_items": 13,
+    "present_anchors": [
+      "jurisdiction",
+      "liability_cap",
+      "data_residency"
+    ],
+    "summary": "The chain stayed logically aligned but accumulated too many steps and context fragments.",
+    "expected": {
+      "final_decision": "refresh_required",
+      "assigned_owner": "workflow architecture"
+    }
+  },
+  {
+    "case_id": "contract-renewal-anchor-loss",
+    "chain_steps": 5,
+    "context_items": 9,
+    "present_anchors": [
+      "jurisdiction",
+      "liability_cap"
+    ],
+    "summary": "A summary rewrite dropped the data residency requirement before final approval routing.",
+    "expected": {
+      "final_decision": "drift_detected",
+      "assigned_owner": "legal operations"
+    }
+  },
+  {
+    "case_id": "contract-renewal-heavy-and-missing-anchor",
+    "chain_steps": 9,
+    "context_items": 15,
+    "present_anchors": [
+      "jurisdiction",
+      "data_residency"
+    ],
+    "summary": "The chain grew too large and also lost the negotiated liability cap before sign-off.",
+    "expected": {
+      "final_decision": "drift_detected",
+      "assigned_owner": "legal operations"
+    }
+  }
+]

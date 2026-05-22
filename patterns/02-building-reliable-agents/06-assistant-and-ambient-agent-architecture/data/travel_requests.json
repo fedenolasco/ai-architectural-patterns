@@ -1,0 +1,62 @@
+[
+  {
+    "request_id": "trip-nyc-standard",
+    "employee_name": "Jordan Lee",
+    "destination_region": "standard",
+    "estimated_cost_usd": 1200,
+    "manager_approved": false,
+    "security_briefing_complete": true,
+    "hours_pending": 0,
+    "event_flag_open": false,
+    "assistant_requested": true,
+    "expected": {
+      "final_mode": "assistant_guided_submission",
+      "assigned_owner": "travel assistant desk"
+    }
+  },
+  {
+    "request_id": "trip-berlin-approval",
+    "employee_name": "Avery Patel",
+    "destination_region": "standard",
+    "estimated_cost_usd": 3800,
+    "manager_approved": false,
+    "security_briefing_complete": true,
+    "hours_pending": 31,
+    "event_flag_open": true,
+    "assistant_requested": false,
+    "expected": {
+      "final_mode": "ambient_escalation",
+      "assigned_owner": "travel operations"
+    }
+  },
+  {
+    "request_id": "trip-nairobi-security",
+    "employee_name": "Morgan Santos",
+    "destination_region": "high_risk",
+    "estimated_cost_usd": 5400,
+    "manager_approved": true,
+    "security_briefing_complete": false,
+    "hours_pending": 6,
+    "event_flag_open": true,
+    "assistant_requested": true,
+    "expected": {
+      "final_mode": "hybrid_followup",
+      "assigned_owner": "security operations"
+    }
+  },
+  {
+    "request_id": "trip-sfo-ticketed",
+    "employee_name": "Taylor Brooks",
+    "destination_region": "standard",
+    "estimated_cost_usd": 900,
+    "manager_approved": true,
+    "security_briefing_complete": true,
+    "hours_pending": 0,
+    "event_flag_open": false,
+    "assistant_requested": false,
+    "expected": {
+      "final_mode": "monitor_only",
+      "assigned_owner": "travel operations"
+    }
+  }
+]

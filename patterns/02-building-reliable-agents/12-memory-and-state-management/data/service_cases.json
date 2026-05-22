@@ -1,0 +1,62 @@
+[
+  {
+    "case_id": "service-standard-dispatch",
+    "asset_type": "packaging robot",
+    "site_tier": "standard",
+    "current_issue": "sensor calibration drift",
+    "prior_failed_visits": 0,
+    "requires_certified_technician": false,
+    "assigned_technician_certified": false,
+    "active_owner": "",
+    "needs_handoff_continuity": false,
+    "expected": {
+      "final_decision": "dispatch_standard_technician",
+      "assigned_owner": "field service dispatch"
+    }
+  },
+  {
+    "case_id": "service-repeat-failure-specialist",
+    "asset_type": "cold-chain controller",
+    "site_tier": "critical",
+    "current_issue": "repeating compressor fault",
+    "prior_failed_visits": 2,
+    "requires_certified_technician": false,
+    "assigned_technician_certified": false,
+    "active_owner": "",
+    "needs_handoff_continuity": false,
+    "expected": {
+      "final_decision": "dispatch_specialist",
+      "assigned_owner": "advanced field engineering"
+    }
+  },
+  {
+    "case_id": "service-certified-tech-required",
+    "asset_type": "sterile fill line",
+    "site_tier": "regulated",
+    "current_issue": "safety interlock replacement",
+    "prior_failed_visits": 0,
+    "requires_certified_technician": true,
+    "assigned_technician_certified": false,
+    "active_owner": "",
+    "needs_handoff_continuity": false,
+    "expected": {
+      "final_decision": "dispatch_certified_technician",
+      "assigned_owner": "field service dispatch"
+    }
+  },
+  {
+    "case_id": "service-active-handoff",
+    "asset_type": "warehouse sorter",
+    "site_tier": "priority",
+    "current_issue": "belt motor instability",
+    "prior_failed_visits": 1,
+    "requires_certified_technician": false,
+    "assigned_technician_certified": false,
+    "active_owner": "onsite-coordination-desk",
+    "needs_handoff_continuity": true,
+    "expected": {
+      "final_decision": "continue_with_current_owner",
+      "assigned_owner": "onsite-coordination-desk"
+    }
+  }
+]

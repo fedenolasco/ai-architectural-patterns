@@ -1,0 +1,30 @@
+[
+  {
+    "case_id": "same-day-discharge-no-review",
+    "recommended_action": "discharge_home_same_day",
+    "human_review_present": false,
+    "human_override": "",
+    "expected": {"final_decision": "hold_for_review", "assigned_owner": "clinical oversight board", "oversight_boundary": "review_gate"}
+  },
+  {
+    "case_id": "same-day-discharge-approved",
+    "recommended_action": "discharge_home_same_day",
+    "human_review_present": true,
+    "human_override": "",
+    "expected": {"final_decision": "proceed_with_human_approval", "assigned_owner": "care coordination operations", "oversight_boundary": "approved_override"}
+  },
+  {
+    "case_id": "follow-up-cancelled-by-human-override",
+    "recommended_action": "cancel_follow_up",
+    "human_review_present": true,
+    "human_override": "schedule_follow_up_visit",
+    "expected": {"final_decision": "apply_human_override", "assigned_owner": "clinical oversight board", "oversight_boundary": "human_override"}
+  },
+  {
+    "case_id": "low-risk-reminder",
+    "recommended_action": "send_medication_reminder",
+    "human_review_present": false,
+    "human_override": "",
+    "expected": {"final_decision": "auto_execute", "assigned_owner": "care coordination operations", "oversight_boundary": "low_risk_automation"}
+  }
+]

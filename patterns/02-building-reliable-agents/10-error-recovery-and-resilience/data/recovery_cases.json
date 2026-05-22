@@ -1,0 +1,54 @@
+[
+  {
+    "case_id": "maintenance-transient-timeout-retry",
+    "workflow_step": "fetch_spare_part_availability",
+    "error_code": "transient_timeout",
+    "failure_count": 1,
+    "recovery_succeeds_on_attempt": 2,
+    "fallback_available": false,
+    "severity": "medium",
+    "expected": {
+      "final_decision": "recovered_via_retry",
+      "assigned_owner": "integration operations"
+    }
+  },
+  {
+    "case_id": "maintenance-upstream-outage-fallback",
+    "workflow_step": "load_maintenance_inventory",
+    "error_code": "dependency_unavailable",
+    "failure_count": 3,
+    "recovery_succeeds_on_attempt": null,
+    "fallback_available": true,
+    "severity": "high",
+    "expected": {
+      "final_decision": "recovered_via_fallback",
+      "assigned_owner": "automation reliability"
+    }
+  },
+  {
+    "case_id": "maintenance-write-conflict-escalation",
+    "workflow_step": "submit_dispatch_order",
+    "error_code": "write_conflict",
+    "failure_count": 2,
+    "recovery_succeeds_on_attempt": null,
+    "fallback_available": false,
+    "severity": "high",
+    "expected": {
+      "final_decision": "escalated_to_human",
+      "assigned_owner": "maintenance planning"
+    }
+  },
+  {
+    "case_id": "maintenance-invalid-request-escalation",
+    "workflow_step": "validate_dispatch_request",
+    "error_code": "validation_error",
+    "failure_count": 1,
+    "recovery_succeeds_on_attempt": null,
+    "fallback_available": false,
+    "severity": "critical",
+    "expected": {
+      "final_decision": "escalated_to_human",
+      "assigned_owner": "maintenance planning"
+    }
+  }
+]

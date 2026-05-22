@@ -1,0 +1,19 @@
+{
+  "auto_approve_limit_usd": 15000,
+  "filing_deadline_days": 30,
+  "fraud_review_threshold": 70,
+  "excluded_causes": [
+    "earthquake",
+    "intentional_damage"
+  ],
+  "covered_policy_types": [
+    "homeowners"
+  ],
+  "required_output_fields": [
+    "claim_id",
+    "decision",
+    "payout_cap_usd",
+    "next_step",
+    "reason_code"
+  ]
+}

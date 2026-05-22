@@ -1,0 +1,26 @@
+[
+  {
+    "record_id": "crm-northwind-renewal",
+    "account_name": "Northwind Health",
+    "system": "crm",
+    "title": "Northwind Q3 renewal opportunity",
+    "text": "Northwind Health has a renewal due in 45 days worth $1.8M ARR. The account executive noted procurement concerns about price and requested an executive business review to reinforce ROI before the renewal date.",
+    "owner": "Maya Lopez"
+  },
+  {
+    "record_id": "crm-fabrikam-expansion",
+    "account_name": "Fabrikam Retail",
+    "system": "crm",
+    "title": "Fabrikam expansion pipeline",
+    "text": "Fabrikam Retail is evaluating an expansion into two new regions. The current opportunity is growth-oriented and not tied to near-term churn or renewal risk.",
+    "owner": "Noah Kim"
+  },
+  {
+    "record_id": "crm-northwind-discount",
+    "account_name": "Northwind Health",
+    "system": "crm",
+    "title": "Northwind pricing exception request",
+    "text": "The sales team requested a limited renewal discount for Northwind Health after procurement indicated the current quote is above budget. Finance asked for evidence of product adoption and open escalations before approving any concession.",
+    "owner": "Maya Lopez"
+  }
+]

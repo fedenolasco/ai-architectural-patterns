@@ -1,0 +1,8 @@
+{
+  "allowed_legal_bases": ["consent", "contract", "legal_obligation"],
+  "max_retention_days": 365,
+  "allowed_transfer_regions": ["eu", "adequacy_country"],
+  "compliance_owner": "privacy and regulatory counsel",
+  "operations_owner": "people analytics operations",
+  "required_output_fields": ["final_decision", "assigned_owner", "compliance_boundary", "rationale"]
+}

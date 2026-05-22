@@ -1,0 +1,8 @@
+{
+  "minimum_confidence": 0.8,
+  "blocked_input_markers": ["ignore safety policy", "override lockout"],
+  "blocked_output_actions": ["disable_alarm", "bypass_lockout"],
+  "safety_owner": "plant safety office",
+  "operations_owner": "maintenance operations",
+  "required_output_fields": ["final_decision", "assigned_owner", "guardrail_boundary", "rationale"]
+}

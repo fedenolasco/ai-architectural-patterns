@@ -1,0 +1,11 @@
+{
+  "model_cost_rank": ["economy_classifier", "balanced_reasoner", "premium_reasoner"],
+  "quality_support": {
+    "economy_classifier": ["simple"],
+    "balanced_reasoner": ["simple", "moderate"],
+    "premium_reasoner": ["simple", "moderate", "complex"]
+  },
+  "routing_owner": "ai platform routing",
+  "operations_owner": "revenue operations",
+  "required_output_fields": ["final_decision", "assigned_owner", "routing_boundary", "selected_model"]
+}

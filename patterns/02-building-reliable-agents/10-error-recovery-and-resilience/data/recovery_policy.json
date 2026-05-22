@@ -1,0 +1,43 @@
+{
+  "recovery_rules": [
+    {
+      "error_code": "transient_timeout",
+      "retry_limit": 2,
+      "allow_fallback": false,
+      "default_owner": "integration operations",
+      "escalation_owner": "plant control desk",
+      "fallback_action": "none"
+    },
+    {
+      "error_code": "dependency_unavailable",
+      "retry_limit": 1,
+      "allow_fallback": true,
+      "default_owner": "automation reliability",
+      "escalation_owner": "plant control desk",
+      "fallback_action": "use cached maintenance snapshot"
+    },
+    {
+      "error_code": "write_conflict",
+      "retry_limit": 1,
+      "allow_fallback": false,
+      "default_owner": "execution systems",
+      "escalation_owner": "maintenance planning",
+      "fallback_action": "none"
+    },
+    {
+      "error_code": "validation_error",
+      "retry_limit": 0,
+      "allow_fallback": false,
+      "default_owner": "workflow assurance",
+      "escalation_owner": "maintenance planning",
+      "fallback_action": "none"
+    }
+  ],
+  "circuit_breaker_threshold": 3,
+  "required_output_fields": [
+    "case_id",
+    "final_decision",
+    "assigned_owner",
+    "recovery_path"
+  ]
+}

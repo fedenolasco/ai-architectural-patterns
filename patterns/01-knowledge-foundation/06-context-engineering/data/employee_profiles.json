@@ -1,0 +1,18 @@
+[
+  {
+    "employee_id": "employee-e104",
+    "name": "Avery Chen",
+    "employment_type": "full_time",
+    "tenure_months": 18,
+    "department": "People Operations",
+    "location": "US"
+  },
+  {
+    "employee_id": "employee-e208",
+    "name": "Jordan Patel",
+    "employment_type": "contractor",
+    "tenure_months": 9,
+    "department": "Talent Acquisition",
+    "location": "US"
+  }
+]

@@ -1,0 +1,22 @@
+[
+  {
+    "chunk_id": "credit-risk-policy",
+    "source": "Credit Risk Policy Manual",
+    "text": "All loan applications with a credit risk score above 70 must be reviewed by a senior credit officer before approval. High-risk applicants require dual sign-off from both the credit officer and the regional risk director."
+  },
+  {
+    "chunk_id": "kyc-requirements",
+    "source": "KYC Compliance Guidelines",
+    "text": "Know Your Customer procedures require identity verification, beneficial ownership disclosure, and adverse media screening before any credit facility above the standard threshold is approved."
+  },
+  {
+    "chunk_id": "collateral-policy",
+    "source": "Collateral Assessment Policy",
+    "text": "Collateral must be independently valued within 90 days of application. Property assets are acceptable as primary collateral for secured lending facilities up to 80 percent of assessed value."
+  },
+  {
+    "chunk_id": "approval-escalation",
+    "source": "Approval Escalation Procedure",
+    "text": "When dual sign-off is required, the case is escalated to the regional credit committee. The committee reviews both the credit officer recommendation and the risk director assessment before a final decision is made."
+  }
+]

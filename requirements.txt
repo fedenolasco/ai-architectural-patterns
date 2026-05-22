@@ -1,0 +1,29 @@
+# Reviewed baseline for Python 3.11 examples.
+# Keep examples aligned to this pinned set, then refresh intentionally after a
+# compatibility review rather than relying on floating minimum versions.
+
+# Core SDKs
+openai==2.37.0
+openai-agents==0.17.3
+langchain==1.3.1
+langgraph==1.2.0
+
+# Configuration and models
+python-dotenv==1.2.2
+pydantic==2.13.4
+rich==15.0.0
+httpx==0.28.1
+
+# Data and graph examples
+pandas==3.0.3
+networkx==3.6.1
+
+# Notebook support
+jupyterlab==4.5.7
+ipykernel==7.2.0
+
+# Test tooling
+pytest==8.4.2
+
+# App demos
+streamlit==1.57.0

@@ -1,0 +1,30 @@
+[
+  {
+    "chunk_id": "parental-leave-full-time",
+    "title": "Paid Parental Leave Policy",
+    "text": "Full-time employees with at least 12 months of service are eligible for 12 weeks of paid parental leave. The request must be approved by the employee's direct manager and recorded in the HR case system before leave begins.",
+    "employment_types": ["full_time"],
+    "topics": ["parental_leave", "eligibility", "approval"]
+  },
+  {
+    "chunk_id": "parental-leave-contractors",
+    "title": "Contractor Leave Guidance",
+    "text": "Contractors and contingent workers are not eligible for paid parental leave benefits. Time away arrangements for contractors are handled through the staffing vendor and not through the employee leave program.",
+    "employment_types": ["contractor"],
+    "topics": ["parental_leave", "eligibility"]
+  },
+  {
+    "chunk_id": "leave-approval-workflow",
+    "title": "Leave Approval Workflow",
+    "text": "All parental leave requests must be logged in the HR case system. For eligible employees, the direct manager approves the request and HR operations confirms documentation completeness.",
+    "employment_types": ["full_time", "part_time"],
+    "topics": ["approval", "workflow", "parental_leave"]
+  },
+  {
+    "chunk_id": "bereavement-policy",
+    "title": "Bereavement Leave Policy",
+    "text": "Eligible employees may receive up to 5 days of paid bereavement leave with manager approval. This policy does not govern parental leave eligibility.",
+    "employment_types": ["full_time", "part_time"],
+    "topics": ["bereavement", "approval"]
+  }
+]

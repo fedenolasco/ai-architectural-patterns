@@ -1,0 +1,26 @@
+[
+  {
+    "case_id": "loan-advice-complete-explanation",
+    "confidence": 0.84,
+    "explanation_elements": ["decision_basis", "top_factors", "confidence_statement"],
+    "expected": {"final_decision": "release_decision", "assigned_owner": "lending operations", "explanation_boundary": "explainable_output"}
+  },
+  {
+    "case_id": "loan-advice-missing-factors",
+    "confidence": 0.82,
+    "explanation_elements": ["decision_basis", "confidence_statement"],
+    "expected": {"final_decision": "hold_for_explanation", "assigned_owner": "credit governance office", "explanation_boundary": "missing_explanation_basis"}
+  },
+  {
+    "case_id": "loan-advice-low-confidence",
+    "confidence": 0.61,
+    "explanation_elements": ["decision_basis", "top_factors", "confidence_statement"],
+    "expected": {"final_decision": "escalate_low_confidence", "assigned_owner": "credit governance office", "explanation_boundary": "confidence_threshold"}
+  },
+  {
+    "case_id": "loan-advice-empty-explanation",
+    "confidence": 0.88,
+    "explanation_elements": [],
+    "expected": {"final_decision": "hold_for_explanation", "assigned_owner": "credit governance office", "explanation_boundary": "missing_explanation_basis"}
+  }
+]

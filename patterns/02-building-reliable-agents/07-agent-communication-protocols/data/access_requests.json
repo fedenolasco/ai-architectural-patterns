@@ -1,0 +1,65 @@
+[
+  {
+    "request_id": "req-salesforce-standard",
+    "employee_name": "Jordan Kim",
+    "system_name": "salesforce",
+    "privileged_access": false,
+    "manager_approved": true,
+    "identity_account_ready": true,
+    "granted_scopes": [
+      "access.read",
+      "access.write"
+    ],
+    "expected": {
+      "final_decision": "provision_access",
+      "assigned_owner": "saas operations"
+    }
+  },
+  {
+    "request_id": "req-bi-license-under-scoped",
+    "employee_name": "Morgan Diaz",
+    "system_name": "bi-platform",
+    "privileged_access": false,
+    "manager_approved": true,
+    "identity_account_ready": true,
+    "granted_scopes": [
+      "access.read"
+    ],
+    "expected": {
+      "final_decision": "protocol_rejected",
+      "assigned_owner": "access platform"
+    }
+  },
+  {
+    "request_id": "req-admin-console-privileged",
+    "employee_name": "Casey Shah",
+    "system_name": "admin-console",
+    "privileged_access": true,
+    "manager_approved": true,
+    "identity_account_ready": true,
+    "granted_scopes": [
+      "access.read",
+      "governance.review"
+    ],
+    "expected": {
+      "final_decision": "governance_review",
+      "assigned_owner": "security governance"
+    }
+  },
+  {
+    "request_id": "req-contractor-identity-pending",
+    "employee_name": "Alex Monroe",
+    "system_name": "project-hub",
+    "privileged_access": false,
+    "manager_approved": true,
+    "identity_account_ready": false,
+    "granted_scopes": [
+      "access.read",
+      "access.write"
+    ],
+    "expected": {
+      "final_decision": "await_identity",
+      "assigned_owner": "identity operations"
+    }
+  }
+]

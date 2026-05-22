@@ -1,0 +1,7 @@
+{
+  "minimum_confidence": 0.75,
+  "required_explanation_elements": ["decision_basis", "top_factors", "confidence_statement"],
+  "governance_owner": "credit governance office",
+  "operations_owner": "lending operations",
+  "required_output_fields": ["final_decision", "assigned_owner", "explanation_boundary", "rationale"]
+}

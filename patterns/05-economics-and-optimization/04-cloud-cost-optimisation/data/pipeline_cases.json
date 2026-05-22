@@ -1,0 +1,50 @@
+[
+  {
+    "case_id": "catalog-batch-ready",
+    "base_unit_cost_usd": 1.5,
+    "cache_hit_available": false,
+    "batch_eligible": true,
+    "async_eligible": true,
+    "expected": {
+      "final_decision": "use_batch_and_async",
+      "assigned_owner": "commerce operations",
+      "cloud_boundary": "batched_optimization"
+    }
+  },
+  {
+    "case_id": "catalog-cache-hit",
+    "base_unit_cost_usd": 0.9,
+    "cache_hit_available": true,
+    "batch_eligible": false,
+    "async_eligible": false,
+    "expected": {
+      "final_decision": "serve_from_cache",
+      "assigned_owner": "commerce operations",
+      "cloud_boundary": "cache_reuse"
+    }
+  },
+  {
+    "case_id": "catalog-async-only",
+    "base_unit_cost_usd": 1.4,
+    "cache_hit_available": false,
+    "batch_eligible": false,
+    "async_eligible": true,
+    "expected": {
+      "final_decision": "shift_to_async_queue",
+      "assigned_owner": "commerce operations",
+      "cloud_boundary": "async_smoothing"
+    }
+  },
+  {
+    "case_id": "catalog-no-optimization-path",
+    "base_unit_cost_usd": 1.6,
+    "cache_hit_available": false,
+    "batch_eligible": false,
+    "async_eligible": false,
+    "expected": {
+      "final_decision": "escalate_platform_review",
+      "assigned_owner": "cloud platform engineering",
+      "cloud_boundary": "cost_ceiling"
+    }
+  }
+]

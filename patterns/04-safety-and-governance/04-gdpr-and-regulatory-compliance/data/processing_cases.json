@@ -1,0 +1,46 @@
+[
+  {
+    "case_id": "eu-survey-consent-valid",
+    "legal_basis": "consent",
+    "retention_days": 120,
+    "transfer_region": "eu",
+    "expected": {
+      "final_decision": "process",
+      "assigned_owner": "people analytics operations",
+      "compliance_boundary": "compliant_processing"
+    }
+  },
+  {
+    "case_id": "eu-survey-retention-expired",
+    "legal_basis": "consent",
+    "retention_days": 540,
+    "transfer_region": "eu",
+    "expected": {
+      "final_decision": "delete_and_stop",
+      "assigned_owner": "privacy and regulatory counsel",
+      "compliance_boundary": "retention_limit"
+    }
+  },
+  {
+    "case_id": "eu-survey-no-legal-basis",
+    "legal_basis": "legitimate_interest",
+    "retention_days": 90,
+    "transfer_region": "eu",
+    "expected": {
+      "final_decision": "block",
+      "assigned_owner": "privacy and regulatory counsel",
+      "compliance_boundary": "lawful_basis"
+    }
+  },
+  {
+    "case_id": "eu-survey-cross-border-review",
+    "legal_basis": "contract",
+    "retention_days": 180,
+    "transfer_region": "non_adequate_country",
+    "expected": {
+      "final_decision": "escalate_transfer_review",
+      "assigned_owner": "privacy and regulatory counsel",
+      "compliance_boundary": "transfer_control"
+    }
+  }
+]

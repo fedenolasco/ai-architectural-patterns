@@ -1,0 +1,66 @@
+[
+  {
+    "case_id": "case-billing-credit",
+    "title": "Billing credit request after duplicate charge",
+    "enterprise_tier": "standard",
+    "severity": 4,
+    "billing_issue": true,
+    "platform_issue": false,
+    "recent_outage": false,
+    "telemetry_attached": false,
+    "reproduction_steps_present": false,
+    "customer_requested_update": true,
+    "expected": {
+      "final_decision": "resolve_case",
+      "assigned_owner": "billing operations"
+    }
+  },
+  {
+    "case_id": "case-merchant-sync",
+    "title": "Merchant checkout sync delay with invoice dispute",
+    "enterprise_tier": "enterprise",
+    "severity": 3,
+    "billing_issue": true,
+    "platform_issue": true,
+    "recent_outage": false,
+    "telemetry_attached": true,
+    "reproduction_steps_present": true,
+    "customer_requested_update": true,
+    "expected": {
+      "final_decision": "coordinated_resolution",
+      "assigned_owner": "support operations"
+    }
+  },
+  {
+    "case_id": "case-platform-outage",
+    "title": "Sev2 platform degradation affecting login",
+    "enterprise_tier": "enterprise",
+    "severity": 2,
+    "billing_issue": false,
+    "platform_issue": true,
+    "recent_outage": true,
+    "telemetry_attached": true,
+    "reproduction_steps_present": true,
+    "customer_requested_update": true,
+    "expected": {
+      "final_decision": "incident_escalation",
+      "assigned_owner": "incident command"
+    }
+  },
+  {
+    "case_id": "case-missing-evidence",
+    "title": "Intermittent platform error without logs",
+    "enterprise_tier": "standard",
+    "severity": 3,
+    "billing_issue": false,
+    "platform_issue": true,
+    "recent_outage": false,
+    "telemetry_attached": false,
+    "reproduction_steps_present": false,
+    "customer_requested_update": true,
+    "expected": {
+      "final_decision": "await_customer",
+      "assigned_owner": "support operations"
+    }
+  }
+]

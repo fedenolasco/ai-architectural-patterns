@@ -1,0 +1,15 @@
+{
+  "ambient_escalation_hours": 24,
+  "high_risk_regions": [
+    "high_risk"
+  ],
+  "travel_owner": "travel operations",
+  "security_owner": "security operations",
+  "assistant_owner": "travel assistant desk",
+  "required_output_fields": [
+    "request_id",
+    "final_mode",
+    "assigned_owner",
+    "rationale"
+  ]
+}

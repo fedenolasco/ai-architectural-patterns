@@ -1,0 +1,66 @@
+[
+  {
+    "campaign_id": "campaign-loyalty-email",
+    "title": "Loyalty renewal email",
+    "channel": "email",
+    "audience_region": "US",
+    "uses_personal_data": true,
+    "shares_with_new_vendor": false,
+    "has_dpia": false,
+    "contains_regulated_claims": false,
+    "creative_approved": true,
+    "budget_usd": 18000,
+    "expected": {
+      "final_decision": "approve_launch",
+      "assigned_owner": "campaign operations"
+    }
+  },
+  {
+    "campaign_id": "campaign-eu-lead-share",
+    "title": "EU demand generation syndication",
+    "channel": "partner_syndication",
+    "audience_region": "EU",
+    "uses_personal_data": true,
+    "shares_with_new_vendor": true,
+    "has_dpia": false,
+    "contains_regulated_claims": false,
+    "creative_approved": true,
+    "budget_usd": 32000,
+    "expected": {
+      "final_decision": "reject",
+      "assigned_owner": "privacy office"
+    }
+  },
+  {
+    "campaign_id": "campaign-global-launch",
+    "title": "Global product reveal",
+    "channel": "video",
+    "audience_region": "Global",
+    "uses_personal_data": false,
+    "shares_with_new_vendor": false,
+    "has_dpia": false,
+    "contains_regulated_claims": false,
+    "creative_approved": true,
+    "budget_usd": 120000,
+    "expected": {
+      "final_decision": "executive_review",
+      "assigned_owner": "marketing leadership"
+    }
+  },
+  {
+    "campaign_id": "campaign-health-claims-social",
+    "title": "Social campaign with health claims",
+    "channel": "social",
+    "audience_region": "US",
+    "uses_personal_data": false,
+    "shares_with_new_vendor": false,
+    "has_dpia": false,
+    "contains_regulated_claims": true,
+    "creative_approved": false,
+    "budget_usd": 14000,
+    "expected": {
+      "final_decision": "reject",
+      "assigned_owner": "brand governance"
+    }
+  }
+]

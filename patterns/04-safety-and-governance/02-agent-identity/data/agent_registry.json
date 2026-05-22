@@ -1,0 +1,45 @@
+{
+  "agents": [
+    {
+      "agent_id": "trial-intake-agent",
+      "authenticated": true,
+      "allowed_tools": [
+        "document_catalog",
+        "metadata_lookup"
+      ],
+      "owner": "clinical operations"
+    },
+    {
+      "agent_id": "disclosure-review-agent",
+      "authenticated": true,
+      "allowed_tools": [
+        "document_catalog",
+        "policy_reference"
+      ],
+      "owner": "regulatory affairs"
+    },
+    {
+      "agent_id": "submission-bot",
+      "authenticated": true,
+      "allowed_tools": [
+        "document_catalog",
+        "regulatory_portal_submit"
+      ],
+      "owner": "regulatory publishing"
+    },
+    {
+      "agent_id": "anonymous-helper",
+      "authenticated": false,
+      "allowed_tools": [],
+      "owner": "security review"
+    }
+  ],
+  "required_output_fields": [
+    "final_decision",
+    "assigned_owner",
+    "identity_boundary",
+    "audit_status"
+  ],
+  "identity_owner": "platform identity administration",
+  "default_owner": "regulatory operations"
+}

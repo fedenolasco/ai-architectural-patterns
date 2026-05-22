@@ -1,0 +1,11 @@
+{
+  "models": {
+    "premium_reasoner": {"input_cost_per_1k": 0.018, "output_cost_per_1k": 0.036},
+    "balanced_assistant": {"input_cost_per_1k": 0.008, "output_cost_per_1k": 0.016},
+    "economy_summarizer": {"input_cost_per_1k": 0.003, "output_cost_per_1k": 0.006}
+  },
+  "budget_threshold_usd": 0.08,
+  "finance_owner": "ai cost management",
+  "operations_owner": "support operations",
+  "required_output_fields": ["final_decision", "assigned_owner", "cost_boundary", "estimated_cost_usd"]
+}

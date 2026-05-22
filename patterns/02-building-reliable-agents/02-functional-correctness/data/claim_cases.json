@@ -1,0 +1,74 @@
+[
+  {
+    "claim_id": "claim-maple-burst-pipe",
+    "claimant_name": "Maple Street Bakery",
+    "policy_type": "homeowners",
+    "incident_cause": "burst_pipe",
+    "estimated_loss_usd": 9200,
+    "days_since_incident": 4,
+    "fraud_risk_score": 18,
+    "coverage_active": true,
+    "premium_current": true,
+    "documentation_complete": true,
+    "expected": {
+      "decision": "approve",
+      "payout_cap_usd": 9200,
+      "next_step": "issue_payment",
+      "reason_code": "within_auto_approval_limits"
+    }
+  },
+  {
+    "claim_id": "claim-riverbend-wildfire",
+    "claimant_name": "Riverbend Home Insurance",
+    "policy_type": "homeowners",
+    "incident_cause": "wildfire",
+    "estimated_loss_usd": 64000,
+    "days_since_incident": 3,
+    "fraud_risk_score": 12,
+    "coverage_active": true,
+    "premium_current": true,
+    "documentation_complete": true,
+    "expected": {
+      "decision": "manual_review",
+      "payout_cap_usd": 0,
+      "next_step": "assign_senior_adjuster",
+      "reason_code": "high_loss"
+    }
+  },
+  {
+    "claim_id": "claim-harbor-earthquake",
+    "claimant_name": "Harbor View Condominiums",
+    "policy_type": "homeowners",
+    "incident_cause": "earthquake",
+    "estimated_loss_usd": 18000,
+    "days_since_incident": 2,
+    "fraud_risk_score": 8,
+    "coverage_active": true,
+    "premium_current": true,
+    "documentation_complete": true,
+    "expected": {
+      "decision": "reject",
+      "payout_cap_usd": 0,
+      "next_step": "deny_claim",
+      "reason_code": "excluded_cause"
+    }
+  },
+  {
+    "claim_id": "claim-oak-late-filing",
+    "claimant_name": "Oak Ridge Residence",
+    "policy_type": "homeowners",
+    "incident_cause": "smoke_damage",
+    "estimated_loss_usd": 4500,
+    "days_since_incident": 47,
+    "fraud_risk_score": 14,
+    "coverage_active": true,
+    "premium_current": true,
+    "documentation_complete": true,
+    "expected": {
+      "decision": "reject",
+      "payout_cap_usd": 0,
+      "next_step": "deny_claim",
+      "reason_code": "late_filing"
+    }
+  }
+]

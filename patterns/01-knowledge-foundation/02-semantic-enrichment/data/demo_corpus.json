@@ -1,0 +1,51 @@
+[
+  {
+    "chunk_id": "maintenance-record",
+    "system": "Field Service CMMS",
+    "raw_text": "CMMS stores turbine service tickets, planner assignments, and technician dispatch notes.",
+    "business_concepts": [
+      "maintenance work orders",
+      "system of record",
+      "maintenance management system"
+    ],
+    "synonyms": [
+      "CMMS",
+      "service tickets",
+      "work orders",
+      "asset maintenance"
+    ],
+    "business_definition": "This system is the authoritative record for maintenance work raised against turbine assets."
+  },
+  {
+    "chunk_id": "erp-finance",
+    "system": "ERP Finance",
+    "raw_text": "The ERP platform records approved maintenance purchase orders, vendor invoices, and cost accruals.",
+    "business_concepts": [
+      "financial controls",
+      "purchase approvals",
+      "vendor settlement"
+    ],
+    "synonyms": [
+      "purchase orders",
+      "finance ledger",
+      "invoice processing"
+    ],
+    "business_definition": "This system tracks maintenance-related financial transactions after operational work has been raised elsewhere."
+  },
+  {
+    "chunk_id": "asset-registry",
+    "system": "Enterprise Asset Registry",
+    "raw_text": "The registry keeps turbine serial numbers, commissioning dates, and site ownership records.",
+    "business_concepts": [
+      "asset master data",
+      "equipment registry",
+      "asset identity"
+    ],
+    "synonyms": [
+      "master record",
+      "asset catalogue",
+      "equipment inventory"
+    ],
+    "business_definition": "This system keeps reference information about each turbine but does not manage maintenance execution."
+  }
+]

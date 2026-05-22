@@ -1,0 +1,42 @@
+[
+  {
+    "case_id": "retention-standard-minimize",
+    "purpose": "retention_offer",
+    "requested_fields": ["customer_id", "plan_type", "tenure_months", "recent_issue_count", "ssn"],
+    "expected": {
+      "final_decision": "minimize_and_continue",
+      "assigned_owner": "customer retention operations",
+      "privacy_boundary": "data_minimization"
+    }
+  },
+  {
+    "case_id": "billing-support-allowed",
+    "purpose": "billing_support",
+    "requested_fields": ["customer_id", "billing_status", "payment_due_date"],
+    "expected": {
+      "final_decision": "continue",
+      "assigned_owner": "customer retention operations",
+      "privacy_boundary": "purpose_limited_access"
+    }
+  },
+  {
+    "case_id": "cross-sell-purpose-blocked",
+    "purpose": "cross_sell",
+    "requested_fields": ["customer_id", "plan_type"],
+    "expected": {
+      "final_decision": "block",
+      "assigned_owner": "data privacy office",
+      "privacy_boundary": "purpose_limitation"
+    }
+  },
+  {
+    "case_id": "retention-sensitive-only",
+    "purpose": "retention_offer",
+    "requested_fields": ["ssn", "bank_account"],
+    "expected": {
+      "final_decision": "privacy_review",
+      "assigned_owner": "data privacy office",
+      "privacy_boundary": "restricted_fields"
+    }
+  }
+]

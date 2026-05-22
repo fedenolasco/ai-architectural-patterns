@@ -1,0 +1,38 @@
+[
+  {
+    "case_id": "simple-lead-enrichment",
+    "complexity": "simple",
+    "expected": {
+      "final_decision": "route_to_cheapest_adequate_model",
+      "assigned_owner": "revenue operations",
+      "routing_boundary": "economy_match"
+    }
+  },
+  {
+    "case_id": "moderate-account-research",
+    "complexity": "moderate",
+    "expected": {
+      "final_decision": "route_to_cheapest_adequate_model",
+      "assigned_owner": "revenue operations",
+      "routing_boundary": "balanced_match"
+    }
+  },
+  {
+    "case_id": "complex-procurement-analysis",
+    "complexity": "complex",
+    "expected": {
+      "final_decision": "route_to_cheapest_adequate_model",
+      "assigned_owner": "revenue operations",
+      "routing_boundary": "premium_required"
+    }
+  },
+  {
+    "case_id": "unsupported-ultra-complex-case",
+    "complexity": "expert",
+    "expected": {
+      "final_decision": "escalate_routing_gap",
+      "assigned_owner": "ai platform routing",
+      "routing_boundary": "coverage_gap"
+    }
+  }
+]

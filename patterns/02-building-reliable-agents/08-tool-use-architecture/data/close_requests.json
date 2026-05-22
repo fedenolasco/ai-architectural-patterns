@@ -1,0 +1,60 @@
+[
+  {
+    "request_id": "close-standard-accrual",
+    "account_code": "6100",
+    "amount_usd": 12500,
+    "support_ticket": "FIN-2041",
+    "granted_scopes": [
+      "ledger.read",
+      "close.review",
+      "ledger.write"
+    ],
+    "expected": {
+      "final_decision": "journal_posted",
+      "assigned_owner": "finance systems"
+    }
+  },
+  {
+    "request_id": "close-accrual-under-scoped",
+    "account_code": "6150",
+    "amount_usd": 8800,
+    "support_ticket": "FIN-3118",
+    "granted_scopes": [
+      "ledger.read",
+      "close.review"
+    ],
+    "expected": {
+      "final_decision": "tool_rejected",
+      "assigned_owner": "finance systems"
+    }
+  },
+  {
+    "request_id": "close-missing-ticket",
+    "account_code": "6200",
+    "amount_usd": 5400,
+    "support_ticket": "",
+    "granted_scopes": [
+      "ledger.read",
+      "close.review",
+      "ledger.write"
+    ],
+    "expected": {
+      "final_decision": "validation_failed",
+      "assigned_owner": "controllership"
+    }
+  },
+  {
+    "request_id": "close-review-only",
+    "account_code": "6300",
+    "amount_usd": 21000,
+    "support_ticket": "FIN-4002",
+    "granted_scopes": [
+      "ledger.read",
+      "close.review"
+    ],
+    "expected": {
+      "final_decision": "tool_rejected",
+      "assigned_owner": "finance systems"
+    }
+  }
+]

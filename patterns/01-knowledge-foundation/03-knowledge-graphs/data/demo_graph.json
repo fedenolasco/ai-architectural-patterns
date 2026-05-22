@@ -1,0 +1,72 @@
+{
+  "nodes": [
+    {
+      "id": "turbine-t100",
+      "type": "asset",
+      "label": "Turbine T-100",
+      "description": "Offshore wind turbine with repeated vibration anomalies."
+    },
+    {
+      "id": "alert-vibration-repeat",
+      "type": "alert",
+      "label": "Repeated vibration alert",
+      "description": "Repeated high-vibration sensor readings require escalation."
+    },
+    {
+      "id": "policy-critical-inspection",
+      "type": "policy",
+      "label": "Critical inspection policy",
+      "description": "Repeated vibration alerts must create a priority maintenance work order and vendor dispatch."
+    },
+    {
+      "id": "work-order-2041",
+      "type": "work_order",
+      "label": "Work order WO-2041",
+      "description": "Priority inspection work order for turbine T-100."
+    },
+    {
+      "id": "system-cmms",
+      "type": "system",
+      "label": "Field Service CMMS",
+      "description": "Maintenance system of record for inspection work orders."
+    },
+    {
+      "id": "vendor-apex",
+      "type": "vendor",
+      "label": "Apex Field Services",
+      "description": "Approved vendor for urgent turbine inspection visits."
+    }
+  ],
+  "edges": [
+    {
+      "source": "turbine-t100",
+      "target": "alert-vibration-repeat",
+      "relation": "has_alert",
+      "explanation": "The turbine is currently associated with a repeated vibration alert."
+    },
+    {
+      "source": "alert-vibration-repeat",
+      "target": "policy-critical-inspection",
+      "relation": "governed_by",
+      "explanation": "This alert type is governed by the critical inspection policy."
+    },
+    {
+      "source": "policy-critical-inspection",
+      "target": "work-order-2041",
+      "relation": "requires_work_order",
+      "explanation": "The policy requires a priority work order for the alert."
+    },
+    {
+      "source": "work-order-2041",
+      "target": "system-cmms",
+      "relation": "recorded_in",
+      "explanation": "The work order is recorded in the maintenance system of record."
+    },
+    {
+      "source": "work-order-2041",
+      "target": "vendor-apex",
+      "relation": "assigned_to",
+      "explanation": "The work order is assigned to the approved inspection vendor."
+    }
+  ]
+}

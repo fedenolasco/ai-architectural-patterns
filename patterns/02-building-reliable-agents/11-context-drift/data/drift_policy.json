@@ -1,0 +1,17 @@
+{
+  "max_chain_steps_before_refresh": 6,
+  "max_context_items_before_refresh": 10,
+  "required_anchor_fields": [
+    "jurisdiction",
+    "liability_cap",
+    "data_residency"
+  ],
+  "operations_owner": "workflow architecture",
+  "review_owner": "legal operations",
+  "required_output_fields": [
+    "case_id",
+    "final_decision",
+    "assigned_owner",
+    "mitigation"
+  ]
+}

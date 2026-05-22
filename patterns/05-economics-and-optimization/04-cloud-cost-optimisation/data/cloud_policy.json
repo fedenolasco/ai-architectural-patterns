@@ -1,0 +1,9 @@
+{
+  "batch_discount_ratio": 0.4,
+  "cache_hit_cost_ratio": 0.1,
+  "async_queue_discount_ratio": 0.7,
+  "max_unit_cost_usd": 1.2,
+  "platform_owner": "cloud platform engineering",
+  "operations_owner": "commerce operations",
+  "required_output_fields": ["final_decision", "assigned_owner", "cloud_boundary", "estimated_unit_cost_usd"]
+}

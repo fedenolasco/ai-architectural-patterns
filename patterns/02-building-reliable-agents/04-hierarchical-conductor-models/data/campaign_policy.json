@@ -1,0 +1,18 @@
+{
+  "self_serve_budget_limit_usd": 50000,
+  "required_workers": [
+    "brand_safety_worker",
+    "privacy_worker",
+    "finance_worker"
+  ],
+  "campaign_ops_owner": "campaign operations",
+  "privacy_owner": "privacy office",
+  "brand_owner": "brand governance",
+  "finance_owner": "marketing leadership",
+  "required_output_fields": [
+    "campaign_id",
+    "final_decision",
+    "assigned_owner",
+    "rationale"
+  ]
+}

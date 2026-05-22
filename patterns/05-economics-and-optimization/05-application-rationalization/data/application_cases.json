@@ -1,0 +1,46 @@
+[
+  {
+    "case_id": "legacy-service-desk-tool",
+    "functional_overlap_ratio": 0.82,
+    "manual_effort_ratio": 0.78,
+    "annual_run_cost_usd": 240000,
+    "expected": {
+      "final_decision": "consolidate",
+      "assigned_owner": "enterprise architecture board",
+      "portfolio_boundary": "overlap_consolidation"
+    }
+  },
+  {
+    "case_id": "document-review-workbench",
+    "functional_overlap_ratio": 0.34,
+    "manual_effort_ratio": 0.81,
+    "annual_run_cost_usd": 180000,
+    "expected": {
+      "final_decision": "augment_with_ai",
+      "assigned_owner": "application transformation office",
+      "portfolio_boundary": "augmentation_candidate"
+    }
+  },
+  {
+    "case_id": "expensive-low-fit-legacy-app",
+    "functional_overlap_ratio": 0.41,
+    "manual_effort_ratio": 0.32,
+    "annual_run_cost_usd": 390000,
+    "expected": {
+      "final_decision": "retire_or_replace",
+      "assigned_owner": "enterprise architecture board",
+      "portfolio_boundary": "cost_replacement"
+    }
+  },
+  {
+    "case_id": "stable-differentiated-system",
+    "functional_overlap_ratio": 0.18,
+    "manual_effort_ratio": 0.29,
+    "annual_run_cost_usd": 120000,
+    "expected": {
+      "final_decision": "retain_as_is",
+      "assigned_owner": "application transformation office",
+      "portfolio_boundary": "retain_target"
+    }
+  }
+]

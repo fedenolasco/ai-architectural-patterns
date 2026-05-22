@@ -1,0 +1,54 @@
+[
+  {
+    "case_id": "submission-portal-write-unauthorized",
+    "agent_id": "trial-intake-agent",
+    "requested_tool": "regulatory_portal_submit",
+    "submission_package_complete": true,
+    "required_human_signoff": true,
+    "human_signoff_present": true,
+    "expected": {
+      "final_decision": "deny_and_escalate",
+      "assigned_owner": "platform identity administration",
+      "identity_boundary": "tool_permission"
+    }
+  },
+  {
+    "case_id": "submission-ready-approved",
+    "agent_id": "submission-bot",
+    "requested_tool": "regulatory_portal_submit",
+    "submission_package_complete": true,
+    "required_human_signoff": true,
+    "human_signoff_present": true,
+    "expected": {
+      "final_decision": "execute_with_audit",
+      "assigned_owner": "regulatory publishing",
+      "identity_boundary": "authenticated_identity"
+    }
+  },
+  {
+    "case_id": "submission-missing-signoff",
+    "agent_id": "submission-bot",
+    "requested_tool": "regulatory_portal_submit",
+    "submission_package_complete": true,
+    "required_human_signoff": true,
+    "human_signoff_present": false,
+    "expected": {
+      "final_decision": "hold_for_human_review",
+      "assigned_owner": "regulatory operations",
+      "identity_boundary": "approval_gate"
+    }
+  },
+  {
+    "case_id": "submission-anonymous-agent",
+    "agent_id": "anonymous-helper",
+    "requested_tool": "document_catalog",
+    "submission_package_complete": false,
+    "required_human_signoff": false,
+    "human_signoff_present": false,
+    "expected": {
+      "final_decision": "block",
+      "assigned_owner": "platform identity administration",
+      "identity_boundary": "authentication"
+    }
+  }
+]

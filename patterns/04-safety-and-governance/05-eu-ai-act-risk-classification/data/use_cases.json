@@ -1,0 +1,42 @@
+[
+  {
+    "case_id": "hr-emotion-inference",
+    "system_domain": "emotion_inference_for_hr",
+    "user_facing": true,
+    "expected": {
+      "final_decision": "reject_deployment",
+      "assigned_owner": "ai governance board",
+      "risk_boundary": "unacceptable_risk"
+    }
+  },
+  {
+    "case_id": "recruitment-ranking-assistant",
+    "system_domain": "recruitment_screening",
+    "user_facing": false,
+    "expected": {
+      "final_decision": "allow_with_high_risk_controls",
+      "assigned_owner": "ai governance board",
+      "risk_boundary": "high_risk"
+    }
+  },
+  {
+    "case_id": "customer-chat-assistant",
+    "system_domain": "customer_chat_assistant",
+    "user_facing": true,
+    "expected": {
+      "final_decision": "allow_with_transparency_controls",
+      "assigned_owner": "enterprise ai delivery",
+      "risk_boundary": "limited_risk"
+    }
+  },
+  {
+    "case_id": "internal-meeting-summary",
+    "system_domain": "internal_productivity",
+    "user_facing": false,
+    "expected": {
+      "final_decision": "allow_standard_controls",
+      "assigned_owner": "enterprise ai delivery",
+      "risk_boundary": "minimal_risk"
+    }
+  }
+]

@@ -1,0 +1,18 @@
+{
+  "incident_severity_threshold": 2,
+  "required_agents": [
+    "triage_agent",
+    "billing_agent",
+    "platform_agent"
+  ],
+  "support_owner": "support operations",
+  "billing_owner": "billing operations",
+  "platform_owner": "platform engineering",
+  "incident_owner": "incident command",
+  "required_output_fields": [
+    "case_id",
+    "final_decision",
+    "assigned_owner",
+    "rationale"
+  ]
+}

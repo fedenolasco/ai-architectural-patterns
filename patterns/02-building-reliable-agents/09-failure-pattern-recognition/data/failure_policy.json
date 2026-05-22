@@ -1,0 +1,47 @@
+{
+  "failure_patterns": [
+    {
+      "pattern_name": "hallucination",
+      "required_signals": [
+        "unsupported_inventory_claim",
+        "no_system_evidence"
+      ],
+      "owning_team": "inventory intelligence",
+      "mitigation": "require source-backed citations before transfer recommendations are released"
+    },
+    {
+      "pattern_name": "context_loss",
+      "required_signals": [
+        "dropped_supplier_constraint",
+        "missing_transfer_window"
+      ],
+      "owning_team": "workflow architecture",
+      "mitigation": "persist mandatory context checkpoints between planning stages"
+    },
+    {
+      "pattern_name": "goal_drift",
+      "required_signals": [
+        "optimized_wrong_metric",
+        "ignored_service_level_goal"
+      ],
+      "owning_team": "planner experience",
+      "mitigation": "restate the service objective before optimization and validate against the requested goal"
+    },
+    {
+      "pattern_name": "tool_misuse",
+      "required_signals": [
+        "write_action_without_approval",
+        "bypassed_execution_guardrail"
+      ],
+      "owning_team": "automation governance",
+      "mitigation": "route write-capable actions through explicit approval and tool permission checks"
+    }
+  ],
+  "fallback_owner": "operations reliability",
+  "required_output_fields": [
+    "incident_id",
+    "recognized_pattern",
+    "assigned_owner",
+    "recommended_mitigation"
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "tool_cards": [
+    {
+      "tool_name": "get_ledger_balance",
+      "required_scope": "ledger.read",
+      "required_fields": [
+        "account_code"
+      ],
+      "owner": "finance systems"
+    },
+    {
+      "tool_name": "validate_accrual",
+      "required_scope": "close.review",
+      "required_fields": [
+        "amount_usd",
+        "support_ticket"
+      ],
+      "owner": "controllership"
+    },
+    {
+      "tool_name": "post_journal_entry",
+      "required_scope": "ledger.write",
+      "required_fields": [
+        "account_code",
+        "amount_usd",
+        "support_ticket"
+      ],
+      "owner": "finance systems"
+    }
+  ],
+  "finance_owner": "finance systems",
+  "review_owner": "controllership",
+  "required_output_fields": [
+    "request_id",
+    "final_decision",
+    "assigned_owner",
+    "rationale"
+  ]
+}

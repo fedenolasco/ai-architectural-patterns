@@ -1,0 +1,10 @@
+{
+  "allowed_fields_by_purpose": {
+    "retention_offer": ["customer_id", "plan_type", "tenure_months", "recent_issue_count"],
+    "billing_support": ["customer_id", "billing_status", "payment_due_date"]
+  },
+  "restricted_fields": ["ssn", "bank_account", "precise_location"],
+  "privacy_owner": "data privacy office",
+  "marketing_owner": "customer retention operations",
+  "required_output_fields": ["final_decision", "assigned_owner", "privacy_boundary", "rationale"]
+}

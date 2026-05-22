@@ -1,0 +1,10 @@
+{
+  "models": [
+    {"model_id": "claims-drafter-v3", "approved": true, "deprecated": false, "benchmark_score": 0.91, "min_score": 0.85, "owner": "model risk committee"},
+    {"model_id": "claims-drafter-v2", "approved": true, "deprecated": true, "benchmark_score": 0.87, "min_score": 0.85, "owner": "model risk committee"},
+    {"model_id": "claims-drafter-experimental", "approved": false, "deprecated": false, "benchmark_score": 0.79, "min_score": 0.85, "owner": "model risk committee"}
+  ],
+  "operations_owner": "claims operations",
+  "governance_owner": "model risk committee",
+  "required_output_fields": ["final_decision", "assigned_owner", "governance_boundary", "rationale"]
+}

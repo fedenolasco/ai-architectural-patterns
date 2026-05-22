@@ -1,0 +1,8 @@
+{
+  "high_overlap_threshold": 0.75,
+  "high_manual_effort_threshold": 0.7,
+  "high_run_cost_threshold_usd": 300000,
+  "portfolio_owner": "enterprise architecture board",
+  "delivery_owner": "application transformation office",
+  "required_output_fields": ["final_decision", "assigned_owner", "portfolio_boundary", "rationale"]
+}

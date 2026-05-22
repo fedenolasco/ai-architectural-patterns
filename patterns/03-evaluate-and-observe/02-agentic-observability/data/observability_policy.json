@@ -1,0 +1,18 @@
+{
+  "slow_span_threshold_ms": 220,
+  "token_warning_threshold": 180,
+  "trace_owner": "workflow observability",
+  "default_owner": "dispute operations",
+  "tax_owner": "revenue accounting",
+  "reconciliation_owner": "collections operations",
+  "required_trace_fields": [
+    "step_name",
+    "kind",
+    "branch",
+    "tool_name",
+    "tokens_in",
+    "tokens_out",
+    "latency_ms",
+    "detail"
+  ]
+}

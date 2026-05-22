@@ -1,0 +1,46 @@
+[
+  {
+    "case_id": "long-thread-needs-optimization",
+    "input_tokens": 7200,
+    "output_tokens": 900,
+    "quality_tier": "standard",
+    "expected": {
+      "final_decision": "optimize_context_and_route",
+      "assigned_owner": "support operations",
+      "cost_boundary": "budget_optimization"
+    }
+  },
+  {
+    "case_id": "short-thread-economy-path",
+    "input_tokens": 1500,
+    "output_tokens": 220,
+    "quality_tier": "standard",
+    "expected": {
+      "final_decision": "use_economy_route",
+      "assigned_owner": "support operations",
+      "cost_boundary": "efficient_baseline"
+    }
+  },
+  {
+    "case_id": "executive-escalation-premium",
+    "input_tokens": 2400,
+    "output_tokens": 350,
+    "quality_tier": "premium",
+    "expected": {
+      "final_decision": "approve_premium_route",
+      "assigned_owner": "support operations",
+      "cost_boundary": "quality_override"
+    }
+  },
+  {
+    "case_id": "extreme-context-finance-review",
+    "input_tokens": 16000,
+    "output_tokens": 1400,
+    "quality_tier": "premium",
+    "expected": {
+      "final_decision": "escalate_cost_review",
+      "assigned_owner": "ai cost management",
+      "cost_boundary": "finance_escalation"
+    }
+  }
+]

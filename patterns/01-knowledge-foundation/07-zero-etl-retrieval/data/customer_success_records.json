@@ -1,0 +1,26 @@
+[
+  {
+    "record_id": "cs-northwind-adoption",
+    "account_name": "Northwind Health",
+    "system": "customer_success",
+    "title": "Northwind adoption health",
+    "text": "Northwind Health product usage dropped 18 percent over the last 60 days. Two admin champions left the customer team, and onboarding for the replacement users is still incomplete.",
+    "owner": "Rina Shah"
+  },
+  {
+    "record_id": "cs-northwind-support",
+    "account_name": "Northwind Health",
+    "system": "customer_success",
+    "title": "Northwind open escalation summary",
+    "text": "Northwind Health has one unresolved P1 support escalation affecting analytics export workflows. Customer success recommends resolving the escalation before the executive business review and renewal negotiation.",
+    "owner": "Rina Shah"
+  },
+  {
+    "record_id": "cs-contoso-health",
+    "account_name": "Contoso Manufacturing",
+    "system": "customer_success",
+    "title": "Contoso account health",
+    "text": "Contoso Manufacturing shows stable adoption and no active escalations. The renewal is not considered at risk based on current customer success signals.",
+    "owner": "Elena Torres"
+  }
+]

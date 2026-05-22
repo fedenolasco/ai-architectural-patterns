@@ -1,0 +1,54 @@
+[
+  {
+    "case_id": "dispute-missing-contract",
+    "account_name": "Northwind Manufacturing",
+    "dispute_amount_usd": 18500,
+    "contract_on_file": false,
+    "payment_history_complete": true,
+    "tax_code_mismatch": false,
+    "expected": {
+      "final_decision": "manual_review",
+      "assigned_owner": "dispute operations",
+      "tool_calls": 1
+    }
+  },
+  {
+    "case_id": "dispute-tax-mismatch",
+    "account_name": "Blue Harbor Logistics",
+    "dispute_amount_usd": 9200,
+    "contract_on_file": true,
+    "payment_history_complete": true,
+    "tax_code_mismatch": true,
+    "expected": {
+      "final_decision": "tax_review",
+      "assigned_owner": "revenue accounting",
+      "tool_calls": 3
+    }
+  },
+  {
+    "case_id": "dispute-history-gap",
+    "account_name": "Aster Retail Group",
+    "dispute_amount_usd": 12800,
+    "contract_on_file": true,
+    "payment_history_complete": false,
+    "tax_code_mismatch": false,
+    "expected": {
+      "final_decision": "data_reconciliation",
+      "assigned_owner": "collections operations",
+      "tool_calls": 2
+    }
+  },
+  {
+    "case_id": "dispute-clean-auto-resolve",
+    "account_name": "Summit Facilities",
+    "dispute_amount_usd": 4400,
+    "contract_on_file": true,
+    "payment_history_complete": true,
+    "tax_code_mismatch": false,
+    "expected": {
+      "final_decision": "auto_resolve",
+      "assigned_owner": "dispute operations",
+      "tool_calls": 2
+    }
+  }
+]

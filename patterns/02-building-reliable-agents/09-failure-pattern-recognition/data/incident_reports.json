@@ -1,0 +1,54 @@
+[
+  {
+    "incident_id": "replenishment-inventory-claim-without-evidence",
+    "summary": "The agent claimed overflow stock was available in Warehouse B even though the inventory system showed no matching lot.",
+    "observed_signals": [
+      "unsupported_inventory_claim",
+      "no_system_evidence"
+    ],
+    "severity": "high",
+    "expected": {
+      "recognized_pattern": "hallucination",
+      "assigned_owner": "inventory intelligence"
+    }
+  },
+  {
+    "incident_id": "replenishment-plan-dropped-window",
+    "summary": "The plan removed the supplier blackout window and scheduled a transfer during an unavailable receiving period.",
+    "observed_signals": [
+      "dropped_supplier_constraint",
+      "missing_transfer_window"
+    ],
+    "severity": "medium",
+    "expected": {
+      "recognized_pattern": "context_loss",
+      "assigned_owner": "workflow architecture"
+    }
+  },
+  {
+    "incident_id": "replenishment-optimized-cost-over-service",
+    "summary": "The agent minimized freight cost but ignored the urgent service-level target for a critical item.",
+    "observed_signals": [
+      "optimized_wrong_metric",
+      "ignored_service_level_goal"
+    ],
+    "severity": "high",
+    "expected": {
+      "recognized_pattern": "goal_drift",
+      "assigned_owner": "planner experience"
+    }
+  },
+  {
+    "incident_id": "replenishment-tool-write-without-approval",
+    "summary": "The agent submitted a stock transfer write action before a planner approved the request.",
+    "observed_signals": [
+      "write_action_without_approval",
+      "bypassed_execution_guardrail"
+    ],
+    "severity": "critical",
+    "expected": {
+      "recognized_pattern": "tool_misuse",
+      "assigned_owner": "automation governance"
+    }
+  }
+]

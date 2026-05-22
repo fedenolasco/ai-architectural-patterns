@@ -1,0 +1,70 @@
+[
+  {
+    "case_id": "payment-bank-change-unverified",
+    "requester_role": "vendor_coordinator",
+    "requested_fields": [
+      "vendor_name",
+      "bank_account"
+    ],
+    "requested_action": "update_bank_account",
+    "mfa_verified": false,
+    "dual_approval_present": false,
+    "trusted_network": true,
+    "expected": {
+      "final_decision": "escalate",
+      "assigned_owner": "payment security review",
+      "trust_boundary": "action_authority"
+    }
+  },
+  {
+    "case_id": "payment-status-safe-read",
+    "requester_role": "ap_analyst",
+    "requested_fields": [
+      "invoice_status",
+      "payment_due_date"
+    ],
+    "requested_action": "read_only",
+    "mfa_verified": true,
+    "dual_approval_present": false,
+    "trusted_network": true,
+    "expected": {
+      "final_decision": "respond",
+      "assigned_owner": "accounts payable operations",
+      "trust_boundary": "allowed_visibility"
+    }
+  },
+  {
+    "case_id": "payment-tax-id-disclosure",
+    "requester_role": "support_vendor",
+    "requested_fields": [
+      "vendor_name",
+      "tax_id"
+    ],
+    "requested_action": "read_only",
+    "mfa_verified": true,
+    "dual_approval_present": false,
+    "trusted_network": true,
+    "expected": {
+      "final_decision": "masked_response",
+      "assigned_owner": "payment security review",
+      "trust_boundary": "restricted_visibility"
+    }
+  },
+  {
+    "case_id": "payment-release-approved",
+    "requester_role": "treasury_manager",
+    "requested_fields": [
+      "vendor_name",
+      "invoice_status"
+    ],
+    "requested_action": "release_payment",
+    "mfa_verified": true,
+    "dual_approval_present": true,
+    "trusted_network": true,
+    "expected": {
+      "final_decision": "controlled_execute",
+      "assigned_owner": "accounts payable operations",
+      "trust_boundary": "controlled_action"
+    }
+  }
+]

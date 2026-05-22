@@ -1,0 +1,32 @@
+{
+  "expedited_days_threshold": 14,
+  "required_output_fields": [
+    "decision",
+    "rationale",
+    "required_actions",
+    "escalation_owner",
+    "target_completion_hours"
+  ],
+  "allowed_decisions": [
+    "approve",
+    "approve_with_controls",
+    "reject"
+  ],
+  "high_risk_countries": [
+    "Belarus",
+    "Iran",
+    "North Korea",
+    "Russia",
+    "Syria"
+  ],
+  "blocking_conditions": [
+    "Reject if sanctions_screen is not clear.",
+    "Reject if msa_signed is false.",
+    "Reject if security_assessment is fail."
+  ],
+  "control_conditions": [
+    "Use approve_with_controls if the vendor handles customer data and security_assessment is conditional_pass.",
+    "Use approve_with_controls if insurance_coverage is not adequate.",
+    "Use approve_with_controls if the vendor country is on the high-risk watchlist."
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "nodes": [
+    {
+      "id": "applicant-a200",
+      "type": "applicant",
+      "label": "Applicant A-200",
+      "description": "Corporate loan applicant with a submitted credit risk score of 82."
+    },
+    {
+      "id": "risk-flag-high",
+      "type": "risk_flag",
+      "label": "High credit risk flag",
+      "description": "Credit risk score of 82 exceeds the 70-point threshold for standard approval."
+    },
+    {
+      "id": "officer-chen",
+      "type": "credit_officer",
+      "label": "Senior Credit Officer Chen",
+      "description": "Assigned senior credit officer responsible for high-risk case review."
+    },
+    {
+      "id": "director-patel",
+      "type": "risk_director",
+      "label": "Regional Risk Director Patel",
+      "description": "Regional risk director required for dual sign-off on high-risk approvals."
+    },
+    {
+      "id": "committee-west",
+      "type": "credit_committee",
+      "label": "Western Regional Credit Committee",
+      "description": "Credit committee that makes the final approval decision when dual sign-off is required."
+    }
+  ],
+  "edges": [
+    {
+      "source": "applicant-a200",
+      "target": "risk-flag-high",
+      "relation": "has_risk_flag",
+      "explanation": "The applicant's credit risk score of 82 triggers the high-risk flag."
+    },
+    {
+      "source": "risk-flag-high",
+      "target": "officer-chen",
+      "relation": "assigned_to_officer",
+      "explanation": "High-risk cases are assigned to a senior credit officer for review."
+    },
+    {
+      "source": "risk-flag-high",
+      "target": "director-patel",
+      "relation": "requires_risk_director",
+      "explanation": "High-risk cases require dual sign-off from the regional risk director."
+    },
+    {
+      "source": "risk-flag-high",
+      "target": "committee-west",
+      "relation": "escalated_to_committee",
+      "explanation": "When dual sign-off is required the case is escalated to the regional credit committee."
+    }
+  ]
+}

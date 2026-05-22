@@ -1,0 +1,46 @@
+[
+  {
+    "case_id": "legal-ops-over-budget",
+    "team": "legal_ops",
+    "current_monthly_spend_usd": 1760,
+    "proposed_incremental_spend_usd": 140,
+    "expected": {
+      "final_decision": "freeze_and_review",
+      "assigned_owner": "ai finops office",
+      "finops_boundary": "budget_exceeded"
+    }
+  },
+  {
+    "case_id": "sales-ops-warning-threshold",
+    "team": "sales_ops",
+    "current_monthly_spend_usd": 930,
+    "proposed_incremental_spend_usd": 100,
+    "expected": {
+      "final_decision": "approve_with_optimization_plan",
+      "assigned_owner": "platform operations",
+      "finops_boundary": "budget_warning"
+    }
+  },
+  {
+    "case_id": "hr-ops-healthy-budget",
+    "team": "hr_ops",
+    "current_monthly_spend_usd": 420,
+    "proposed_incremental_spend_usd": 90,
+    "expected": {
+      "final_decision": "approve_usage",
+      "assigned_owner": "platform operations",
+      "finops_boundary": "budget_healthy"
+    }
+  },
+  {
+    "case_id": "unknown-team-attribution-gap",
+    "team": "field_ops",
+    "current_monthly_spend_usd": 300,
+    "proposed_incremental_spend_usd": 80,
+    "expected": {
+      "final_decision": "block_until_tagged",
+      "assigned_owner": "ai finops office",
+      "finops_boundary": "usage_attribution"
+    }
+  }
+]

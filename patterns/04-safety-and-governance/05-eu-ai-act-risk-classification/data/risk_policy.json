@@ -1,0 +1,8 @@
+{
+  "unacceptable_domains": ["emotion_inference_for_hr", "social_scoring"],
+  "high_risk_domains": ["recruitment_screening", "creditworthiness_support"],
+  "limited_risk_domains": ["customer_chat_assistant", "marketing_content_generation"],
+  "governance_owner": "ai governance board",
+  "operations_owner": "enterprise ai delivery",
+  "required_output_fields": ["final_decision", "assigned_owner", "risk_boundary", "required_controls"]
+}

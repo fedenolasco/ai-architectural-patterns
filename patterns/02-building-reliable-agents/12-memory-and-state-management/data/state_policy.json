@@ -1,0 +1,17 @@
+{
+  "specialist_threshold_failed_visits": 2,
+  "dispatch_owner": "field service dispatch",
+  "specialist_owner": "advanced field engineering",
+  "required_output_fields": [
+    "case_id",
+    "final_decision",
+    "assigned_owner",
+    "state_path"
+  ],
+  "state_layers": [
+    "working",
+    "episodic",
+    "semantic",
+    "shared"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "supported_protocol_version": "1.0",
+  "capability_scopes": {
+    "identity_account_check": "access.read",
+    "saas_license_assignment": "access.write",
+    "privileged_access_review": "governance.review"
+  },
+  "protocol_owner": "access platform",
+  "identity_owner": "identity operations",
+  "saas_owner": "saas operations",
+  "governance_owner": "security governance",
+  "required_output_fields": [
+    "request_id",
+    "final_decision",
+    "assigned_owner",
+    "rationale"
+  ]
+}

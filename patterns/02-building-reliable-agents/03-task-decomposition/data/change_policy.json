@@ -1,0 +1,19 @@
+{
+  "required_artifacts": [
+    "implementation_plan",
+    "test_evidence",
+    "rollback_plan"
+  ],
+  "max_standard_dependency_count": 2,
+  "max_standard_duration_minutes": 30,
+  "peak_hours_utc": [14, 15, 16, 17, 18],
+  "cab_owner": "change advisory board",
+  "standard_owner": "change operations",
+  "reject_owner": "release manager",
+  "required_output_fields": [
+    "change_id",
+    "final_route",
+    "assigned_owner",
+    "rationale"
+  ]
+}

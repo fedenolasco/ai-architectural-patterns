@@ -1,0 +1,70 @@
+[
+  {
+    "change_id": "change-warehouse-index",
+    "title": "Rebuild warehouse reporting index",
+    "system_tier": "tier2",
+    "customer_facing": false,
+    "regulated_data": false,
+    "dependency_count": 1,
+    "planned_duration_minutes": 20,
+    "scheduled_hour_utc": 22,
+    "implementation_plan": true,
+    "test_evidence": true,
+    "rollback_plan": true,
+    "expected": {
+      "final_route": "standard_approve",
+      "assigned_owner": "change operations"
+    }
+  },
+  {
+    "change_id": "change-billing-schema",
+    "title": "Alter production billing schema",
+    "system_tier": "tier1",
+    "customer_facing": true,
+    "regulated_data": true,
+    "dependency_count": 4,
+    "planned_duration_minutes": 45,
+    "scheduled_hour_utc": 15,
+    "implementation_plan": true,
+    "test_evidence": true,
+    "rollback_plan": true,
+    "expected": {
+      "final_route": "cab_review",
+      "assigned_owner": "change advisory board"
+    }
+  },
+  {
+    "change_id": "change-payroll-hotfix",
+    "title": "Apply payroll export hotfix",
+    "system_tier": "tier2",
+    "customer_facing": false,
+    "regulated_data": true,
+    "dependency_count": 1,
+    "planned_duration_minutes": 15,
+    "scheduled_hour_utc": 19,
+    "implementation_plan": true,
+    "test_evidence": true,
+    "rollback_plan": false,
+    "expected": {
+      "final_route": "reject",
+      "assigned_owner": "release manager"
+    }
+  },
+  {
+    "change_id": "change-erp-batch",
+    "title": "Update ERP nightly settlement batch",
+    "system_tier": "tier2",
+    "customer_facing": false,
+    "regulated_data": false,
+    "dependency_count": 3,
+    "planned_duration_minutes": 25,
+    "scheduled_hour_utc": 21,
+    "implementation_plan": true,
+    "test_evidence": true,
+    "rollback_plan": true,
+    "expected": {
+      "final_route": "cab_review",
+      "assigned_owner": "change advisory board"
+    }
+  }
+]

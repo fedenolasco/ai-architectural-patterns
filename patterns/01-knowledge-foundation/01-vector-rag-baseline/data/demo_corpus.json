@@ -1,0 +1,22 @@
+[
+  {
+    "chunk_id": "asset-operations",
+    "system": "Asset Operations Manual",
+    "text": "Wind turbine maintenance work orders are created in the maintenance management system. Each work order references the asset identifier, the reported fault, and the scheduled technician visit."
+  },
+  {
+    "chunk_id": "erp-finance",
+    "system": "ERP Service Ledger",
+    "text": "The ERP service ledger records vendor invoices, maintenance cost centres, and approved purchase orders after field work is completed."
+  },
+  {
+    "chunk_id": "sensor-platform",
+    "system": "Sensor Monitoring Platform",
+    "text": "The sensor monitoring platform stores turbine vibration alerts, temperature threshold breaches, and telemetry trends used to trigger inspections."
+  },
+  {
+    "chunk_id": "inspection-policy",
+    "system": "Reliability Policy Handbook",
+    "text": "Critical turbine faults require a technician inspection within twenty-four hours, and repeated alerts must be linked back to the originating asset and maintenance history before closure."
+  }
+]

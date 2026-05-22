@@ -1,0 +1,6 @@
+{
+  "high_risk_dispositions": ["discharge_home_same_day", "cancel_follow_up"],
+  "clinical_owner": "clinical oversight board",
+  "operations_owner": "care coordination operations",
+  "required_output_fields": ["final_decision", "assigned_owner", "oversight_boundary", "rationale"]
+}

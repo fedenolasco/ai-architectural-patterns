@@ -1,0 +1,11 @@
+{
+  "monthly_team_budgets": {
+    "legal_ops": 1800,
+    "sales_ops": 1200,
+    "hr_ops": 900
+  },
+  "warning_ratio": 0.85,
+  "finance_owner": "ai finops office",
+  "operations_owner": "platform operations",
+  "required_output_fields": ["final_decision", "assigned_owner", "finops_boundary", "projected_monthly_spend_usd"]
+}
